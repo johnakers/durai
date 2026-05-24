@@ -19,7 +19,7 @@ haxelib install durai
 ```
 
 Once installed, you can run it from anywhere using:
-`haxelib run durai`
+`haxelib run durai`. You can [view it on Haxelib](https://lib.haxe.org/p/durai).
 
 #### Updating
 
@@ -68,7 +68,7 @@ src/Durai.hx:112 memory leak when loading large files
 For a web based output you'll notice that a directory called `durai/` has been created within
 your project. Inside is an `index.html` file with some simple tables showing your results.
 
-![An example image of the web based results](/example-output.png)
+![An example image of the web based results](/example-output.webp)
 
 #### Managing Keywords
 
