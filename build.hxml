@@ -1,0 +1,6 @@
+-cp src
+-main Main
+--macro BuildMacro.incrementBuildNumber()
+-neko bin/durai.n
+# Creates a standalone executable (durai.exe on Windows, durai on Mac/Linux)
+-cmd nekotools boot bin/durai.n

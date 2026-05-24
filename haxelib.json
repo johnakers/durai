@@ -1,0 +1,13 @@
+{
+  "name": "durai",
+  "url": "https://github.com/johnakers/durai/",
+  "license": "MIT",
+  "tags": ["annotation", "commandline", "notes"],
+  "description": "This library is used for annotations, and keeping track of things.",
+  "version": "0.0.1",
+  "classPath": "src/",
+  "releasenote": ".",
+  "contributors": ["johnakers"],
+  "dependencies": {},
+  "main": "Main"
+}
